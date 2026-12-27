@@ -326,5 +326,12 @@ const LIBRARY = [
   "group": "Shrinivasa Acharya",
   "text": "krishnotkirtana-gana-nartana-parau premamritambho-nidhi\ndhiradhira-jana-priyau priya-karau nirmatsarau pujitau",
   "meaning": "In praise of the Six Goswamis, absorbed in singing and dancing for Krishna and dear to all."
+ },
+ {
+  "type": "kirtans",
+  "title": "Mero Mann Lagyo Barsane Mein",
+  "group": "Braj Bhajan",
+  "text": `PASTE THE LYRICS HERE`,
+  "meaning": "The singer’s heart has settled in Barsana, Shri Radha’s home. Worldly ties lose their hold, and the longing is to chant her name, have her darshan and keep the company of saints."
  }
 ];
