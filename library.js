@@ -111,5 +111,220 @@ const LIBRARY = [
   "group": "Brahma Samhita",
   "text": "ishvarah paramah krishnah sac-cid-ananda-vigrahah\nanadir adir govindah sarva-karana-karanam",
   "meaning": "Krishna, Govinda, is the supreme Lord, the beginningless origin and cause of all causes."
+ },
+ {
+  "type": "kirtans",
+  "title": "Gurvashtakam (first verse)",
+  "group": "Vishvanatha Chakravarti Thakur",
+  "text": "samsara-davanala-lidha-loka-\ntranaya karunya-ghanaghanatvam\npraptasya kalyana-gunarnavasya\nvande guroh shri-charanaravindam",
+  "meaning": "I bow to the guru, an ocean of good qualities, whose mercy is like a raincloud putting out the forest fire of worldly life."
+ },
+ {
+  "type": "kirtans",
+  "title": "Gaura Arati",
+  "group": "Bhaktivinoda Thakur",
+  "text": "jaya jaya gorachander arotiko shobha\njahnavi-tata-vane jaga-mana-lobha",
+  "meaning": "Glory to the beautiful arati of Gaurachand in a grove beside the Ganga, which draws the heart of the world."
+ },
+ {
+  "type": "kirtans",
+  "title": "Gauranga Bolite Habe",
+  "group": "Narottama Das Thakur",
+  "text": "gauranga bolite habe pulaka sharira\nhari hari bolite nayane ba’be nira",
+  "meaning": "When will my body thrill on saying Gauranga, and tears flow as I say Hari?"
+ },
+ {
+  "type": "kirtans",
+  "title": "Shri Krishna Chaitanya Prabhu Daya Kara More",
+  "group": "Narottama Das Thakur",
+  "text": "shri-krishna-chaitanya prabhu doya koro more\ntoma vina ke doyalu jagat-samsare",
+  "meaning": "O Lord Chaitanya, be merciful to me. Who in all the world is as kind as you?"
+ },
+ {
+  "type": "kirtans",
+  "title": "Hari Haraye Namah",
+  "group": "Narottama Das Thakur",
+  "text": "hari haraye namah krishna yadavaya namah\nyadavaya madhavaya keshavaya namah",
+  "meaning": "Salutations to Hari, to Krishna of the Yadus, to Madhava and Keshava."
+ },
+ {
+  "type": "kirtans",
+  "title": "Bhaja Gauranga Kaho Gauranga",
+  "group": "Traditional",
+  "text": "bhaja gauranga, kaho gauranga,\nlaha gaurangera nama re (x2)\nbhaja gauranga, kaho gauranga,\nlaha gaurangera nama re (x2)\n\njei jana gauranga bhaje,\nsei hoy amara prana re (x2)\njei jana gauranga bhaje,\nsei hoy amara prana re (x2)\n\nbhaja gauranga, kaho gauranga,\nlaha gaurangera nama re (x2)\n\nbhaja hare krishna, japa hare krishna, le shri harir nama re (x2)\njei jana gauranga bhaje,\nsei hoy amara prana re\n\nhare krishna, hare krishna, krishna krishna, hare hare;\nhare rama, hare rama, rama rama, hare hare (x2)\n\ngauranga buliya du-bahu tuliya,\nnachiya nachiya berao re (x2)\ngauranga buliya du-bahu tuliya,\nnachiya nachiya berao re (x2)\n\nnachiya nachiya berao re\nnachiya nachiya berao re\n\nbhaja gauranga, kaho gauranga,\nlaha gaurangera nama re (x2)\n\nbhaja hare krishna, japa hare krishna, le shri harir nama re (x2)\n\nhare krishna, hare krishna, krishna krishna, hare hare;\nhare rama, hare rama, rama rama, hare hare (x2)\n\ngauranga bhajile, gauranga japile,\nhoy dukher abasan re (x2)\ngauranga bhajile, gauranga japile,\nhoy dukher abasan re (x2)\n\nhoy dukher abasan re (x2)\n\nbhaja gauranga, kaho gauranga,\nlaha gaurangera nama re (x2)\n\njei jana gauranga bhaje, sei hoy amara prana re (x2)\n\nbhaja hare krishna, japa hare krishna, le shri harir nama re (x2)\nbhaja hare krishna, japa hare krishna, le shri harir nama re (x2)\n\nhare krishna, hare krishna, krishna krishna, hare hare;\nhare rama, hare rama, rama rama, hare hare (x2)\nhare krishna, hare krishna, krishna krishna, hare hare;\nhare rama, hare rama, rama rama, hare hare",
+  "meaning": "Worship Gauranga, speak of Gauranga, take Gauranga’s name. Whoever worships Gauranga is dear to me as life. Chant Hare Krishna and take Shri Hari’s name. Raise both arms, call out Gauranga and go about dancing. By worshipping and chanting Gauranga, sorrow comes to an end."
+ },
+ {
+  "type": "kirtans",
+  "title": "Shrita Kamala Kucha Mandala",
+  "group": "Jayadeva Goswami",
+  "text": "shrita-kamala-kucha-mandala dhrita-kundala e,\nkalita-lalita-vanamala jaya jaya deva hare\nradha madhava jaya jaya deva hare\n\ndinamani-mandala-mandana bhava-khandana e,\nmuni-jana-manasa-hamsa jaya jaya deva hare\nradha madhava jaya jaya deva hare\n\nkaliya-vishadhara-ganjana jana-ranjana e,\nyadu-kula-nalina-dinesha jaya jaya deva hare\nradha madhava jaya jaya deva hare\n\nmadhu-mura-naraka-vinashana garudasana e,\nsura-kula-keli-nidana jaya jaya deva hare\nradha madhava jaya jaya deva hare\n\namala-kamala-dala-lochana bhava-mochana e,\ntribhuvana-bhavana-nidhana jaya jaya deva hare\nradha madhava jaya jaya deva hare\n\njanaka-suta-krita-bhushana jita-dushana e,\nsamara-shamita-dasha-kantha jaya jaya deva hare\nradha madhava jaya jaya deva hare\n\nabhinava-jaladhara-sundara dhrita-mandara e,\nshri-mukha-chandra-chakora,\nshri-radha-mukha-chandra-chakora jaya jaya deva hare\nradha madhava jaya jaya deva hare\n\ntava charane pranata vayam iti bhavaya e,\nkuru kushalam pranateshu jaya jaya deva hare\nradha madhava jaya jaya deva hare\n\nshri-jayadeva-kaver uditam idam kurute mudam,\nmangala-manjula-gitam jaya jaya deva hare\nradha madhava jaya jaya deva hare (x8)\n\nnitai gaura hari bol...\njaya jaya gurudeva...\nshri...\n(aap bolo... radha...)\nramana\n(aap bolo... lal...)\nki...\n(aap bolo... jaya...)",
+  "meaning": "From Jayadeva’s Gita Govinda. It praises Hari, lord of Radha: adorned with earrings and forest garland; breaker of worldly bondage; subduer of the serpent Kaliya; slayer of Madhu, Mura and Naraka; lotus-eyed liberator; as Rama, conqueror of Ravana; beautiful as a fresh raincloud, gazing on Radha’s moonlike face. We bow at your feet; bless us. May this auspicious song of Jayadeva bring joy."
+ },
+ {
+  "type": "kirtans",
+  "title": "Nimai Pathshala Anthem",
+  "group": "Nimai Pathshala",
+  "text": "shri..\n(aap bolo... radha...)\nramana\n(aap bolo... lal...)\nki...\n(aap bolo... jaya...)\nradha-ramana... (x18)\ngopala bhatter prana-dhana he (x3)\njaya radha-ramana radha-ramana radhe (x4)\n\nshri radha-govinda ki... jaya...\nradha-govinda... (x16)\nrupa goswamir prana-dhana he (x3)\njaya radha-govinda radha-govinda radhe (x4)\n\nshri radha-gopinatha ki... jaya...\ngopinatha... (x16)\nmadhu panditer prana-dhana he (x3)\njaya radha-gopinatha radha-gopinatha radhe (x4)\n\nshri radha-madana-mohana ki... jaya...\nmadana-mohana... (x18)\nsanatanera prana-dhana he (x3)\njaya radha-madana-mohana radha-madana-mohana radhe (x4)\n\nshri radha-damodara ki... jaya...\ndamodara... (x16)\njiva goswamir prana-dhana he (x3)\njaya radha-damodara radha-damodara radhe (x4)\n\nshri radha-madhava ki... jaya...\nradha-madhava... (x16)\njayadevera prana-dhana he (x3)\njaya radha-madhava radha-madhava radhe (x4)\n\nshri radha-gokulananda ki... jaya...\ngokulananda... (x16)\nvishvanather prana-dhana he (x3)\njaya radha-gokulananda radha-gokulananda radhe (x4)\n\nshri radha-giridhari ki... jaya...\ngiridhari... (x16)\ndasa goswamir prana-dhana he (x3)\njaya radha-giridhari radha-giridhari radhe (x4)\n\nshri radha-shyamasundara ki... jaya...\nshyamasundara... (x16)\nshyamanander prana-dhana he (x3)\njaya radha-shyamasundara radha-shyamasundara radhe (x4)\n\nshri priya-ramana ki... jaya...\npriya-ramana... (x18)\nnimai pathshaler prana-dhana he (x3)\njaya priya-ramana priya-ramana gaura (x4)\n\ngaura gaura ha gaura gaura hari... (x4)\ngaura hari gaura hari gaura gaura gaura hari... (x8)\nnitai gaura hari bol hari bol hari bol hari bol... (x4)\nhari bol hari bol hari bol hari bol... (x4)\nhari bol krishna bol rama bol gaura bol... (x2)\nhari bol hari bol hari bol hari bol... (x2)\nnitai gaura hari bol hari bol hari bol hari bol... (x4)\njaya jaya shri radhe",
+  "meaning": "A call to the beloved Radha-Krishna Deities one by one, each named as the life’s treasure of the devotee who served them, ending with Priya Ramana, the life’s treasure of Nimai Pathshala, and the names of Gaura and Nitai."
+ },
+ {
+  "type": "kirtans",
+  "title": "Acyutam Kesavam Rama Narayanam",
+  "group": "Shankaracharya",
+  "text": "achyutam keshavam rama-narayanam\nkrishna-damodaram vasudevam harim\nshridharam madhavam gopika-vallabham\njanaki-nayakam ramachandram bhaje",
+  "meaning": "I worship Achyuta, Keshava, Krishna and Rama, the beloved of the gopis and lord of Janaki.",
+  "link": "https://kksongs.org/songs/a/acyutamkesavamrama.html"
+ },
+ {
+  "type": "kirtans",
+  "title": "Adharam Madhuram",
+  "group": "Vallabhacharya",
+  "text": "adharam madhuram vadanam madhuram\nnayanam madhuram hasitam madhuram\nhridayam madhuram gamanam madhuram\nmadhuradhipater akhilam madhuram",
+  "meaning": "His lips, face, eyes, smile, heart and walk are sweet. Everything about the Lord of sweetness is sweet.",
+  "link": "https://kksongs.org/songs/a/adharammadhuram.html"
+ },
+ {
+  "type": "kirtans",
+  "title": "Akrodha Paramananda Nityananda Ray",
+  "group": "Lochana Das Thakur",
+  "text": "akrodha paramananda nityananda ray\nabhimana-shunya nitai nagare beday",
+  "meaning": "Nityananda, free from anger and pride and full of joy, wanders through the town.",
+  "link": "https://kksongs.org/songs/a/akrodhaparamananda.html"
+ },
+ {
+  "type": "kirtans",
+  "title": "Amar Jivan",
+  "group": "Bhaktivinoda Thakur",
+  "text": "amara jivana sada pape rata\nnahiko punyera lesha\nparere udvega diyachi ye koto\ndiyachi jivere klesha",
+  "meaning": "My life has been given to wrongdoing, with no trace of virtue. I have troubled others and caused living beings pain.",
+  "link": "https://kksongs.org/songs/a/amarjivan.html"
+ },
+ {
+  "type": "kirtans",
+  "title": "Atma Nivedana Tuwa Pade Kori",
+  "group": "Bhaktivinoda Thakur",
+  "text": "atma-nivedana tuwa pade kori\nhoinu parama sukhi\nduhkha dure gelo chinta na rohilo\nchaudike ananda dekhi",
+  "meaning": "Having offered myself at your feet I am truly happy. Sorrow and worry have gone, and I see joy all around.",
+  "link": "https://kksongs.org/songs/a/atmanivedanatuwapade.html"
+ },
+ {
+  "type": "kirtans",
+  "title": "Vibhavari Shesha",
+  "group": "Bhaktivinoda Thakur",
+  "text": "vibhavari-shesha aloka-pravesha\nnidra chhadi utho jiva\nbolo hari hari mukunda murari\nrama krishna hayagriva",
+  "meaning": "Night is over and light has come. Wake up and chant the names of Hari."
+ },
+ {
+  "type": "kirtans",
+  "title": "Udilo Aruna",
+  "group": "Bhaktivinoda Thakur",
+  "text": "udilo aruna puraba-bhage\ndvija-mani gora amani jage",
+  "meaning": "As the dawn rises in the east, Gaura, jewel of the twice-born, awakes."
+ },
+ {
+  "type": "kirtans",
+  "title": "Jiv Jago",
+  "group": "Bhaktivinoda Thakur",
+  "text": "jiv jago jiv jago gaurachanda bole\nkota nidra yao maya-pishachira kole",
+  "meaning": "Gaurachand calls: wake up, sleeping soul. How long will you sleep in the lap of illusion?"
+ },
+ {
+  "type": "kirtans",
+  "title": "Nadiya Godrume",
+  "group": "Bhaktivinoda Thakur",
+  "text": "nadiya-godrume nityananda mahajana\npatiyachhe nama-hatta jivera karana",
+  "meaning": "In Godruma, Nityananda has opened a marketplace of the holy name for all souls."
+ },
+ {
+  "type": "kirtans",
+  "title": "Gay Gora Madhur Svare",
+  "group": "Bhaktivinoda Thakur",
+  "text": "gay gora madhur svare\nhare krishna hare krishna krishna krishna hare hare",
+  "meaning": "Gaura sings the holy names in a sweet voice."
+ },
+ {
+  "type": "kirtans",
+  "title": "Manasa Deha Geha",
+  "group": "Bhaktivinoda Thakur",
+  "text": "manasa deha geha yo kichhu mora\narpilun tuwa pade nanda-kishora",
+  "meaning": "Mind, body, home and all that is mine I offer at your feet, son of Nanda."
+ },
+ {
+  "type": "kirtans",
+  "title": "Yashomati Nandana",
+  "group": "Bhaktivinoda Thakur",
+  "text": "yashomati-nandana braja-baro-nagara\ngokula-ranjana kana",
+  "meaning": "Krishna, son of Yashoda, hero of Braj and delight of Gokul."
+ },
+ {
+  "type": "kirtans",
+  "title": "Gopinath",
+  "group": "Bhaktivinoda Thakur",
+  "text": "gopinath mama nivedana suno\nvishayi durjana sada kama-rata\nkichhu nahi mora guna",
+  "meaning": "O Gopinath, hear my prayer. I am worldly and full of desire, with no good quality."
+ },
+ {
+  "type": "kirtans",
+  "title": "Ohe Vaishnava Thakur",
+  "group": "Bhaktivinoda Thakur",
+  "text": "ohe vaishnava thakura doyara sagara\ne dase karuna kori",
+  "meaning": "O Vaishnava, ocean of mercy, be kind to this servant."
+ },
+ {
+  "type": "kirtans",
+  "title": "Sharira Avidya Jal",
+  "group": "Bhaktivinoda Thakur",
+  "text": "sharira avidya-jal jodendriya tahe kal\njive phele vishaya-sagore",
+  "meaning": "The body is a net of ignorance and the senses drag the soul into worldliness. Sung before honouring prasada."
+ },
+ {
+  "type": "kirtans",
+  "title": "Nitai Pada Kamala",
+  "group": "Narottama Das Thakur",
+  "text": "nitai-pada-kamala koti-chandra-sushitala\nje chhayay jagata juday",
+  "meaning": "Nitai’s lotus feet are cooling like countless moons, and their shade soothes the world."
+ },
+ {
+  "type": "kirtans",
+  "title": "Hari Hari Biphale",
+  "group": "Narottama Das Thakur",
+  "text": "hari hari biphale janama gonainu\nmanushya-janama paiya radha-krishna na bhajiya",
+  "meaning": "Alas, I have wasted this human birth without worshipping Radha and Krishna."
+ },
+ {
+  "type": "kirtans",
+  "title": "Thakura Vaishnava Pada",
+  "group": "Narottama Das Thakur",
+  "text": "thakura vaishnava-pada avanira susampada\nshuna bhai hana eka mana",
+  "meaning": "Listen with attention: the feet of the Vaishnavas are the great treasure of this earth."
+ },
+ {
+  "type": "kirtans",
+  "title": "Je Anilo Prema Dhana",
+  "group": "Narottama Das Thakur",
+  "text": "je anilo prema-dhana karuna prachura\nheno prabhu kotha gela acharya-thakura",
+  "meaning": "Where has he gone who so mercifully brought the treasure of divine love?"
+ },
+ {
+  "type": "kirtans",
+  "title": "Ei Baro Karuna Koro",
+  "group": "Narottama Das Thakur",
+  "text": "ei-baro karuna koro vaishnava gosai\npatita-pavana toma bine keho nai",
+  "meaning": "Be merciful this once. No one but you purifies the fallen."
+ },
+ {
+  "type": "kirtans",
+  "title": "Tulasi Arati",
+  "group": "Traditional",
+  "text": "namo namah tulasi krishna-preyasi\nradha-krishna-seva pabo ei abhilashi",
+  "meaning": "I bow to Tulasi, beloved of Krishna, longing for the service of Radha and Krishna."
+ },
+ {
+  "type": "kirtans",
+  "title": "Shad Goswami Ashtakam",
+  "group": "Shrinivasa Acharya",
+  "text": "krishnotkirtana-gana-nartana-parau premamritambho-nidhi\ndhiradhira-jana-priyau priya-karau nirmatsarau pujitau",
+  "meaning": "In praise of the Six Goswamis, absorbed in singing and dancing for Krishna and dear to all."
  }
 ];

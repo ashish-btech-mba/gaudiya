@@ -15,7 +15,7 @@ function show(){
     const first=e.title[0].toUpperCase();
     if(first!==letter){letter=first;add($('list'),'h2',letter).id='l-'+letter;const a=add($('az'),'a',letter+' ');a.href='#l-'+letter}
     const d=add($('list'),'details');d.id=slug(e.title);
-    add(d,'summary',e.title);add(d,'p',e.group);add(d,'p',e.text,'v');add(d,'p',e.meaning);
+    add(d,'summary',e.title);add(d,'p',e.group);add(d,'p',e.text,'v');add(d,'p',e.meaning);if(e.link){const l=add(add(d,'p'),'a','Full song at kksongs.org');l.href=e.link}
   });
 }
 function openLink(){const x=$(location.hash.slice(1));if(x&&x.tagName==='DETAILS'){x.open=true;x.scrollIntoView()}}

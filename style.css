@@ -42,8 +42,8 @@ nav{gap:.3rem .9rem;font-size:.95rem}
 #story{height:300vh}
 .stage{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center;background:#071c1f;color:#fff;text-align:center}
 .stage>*{grid-area:1/1}
-.glow{width:70vmin;height:70vmin;border-radius:50%;background:radial-gradient(circle,#ffd24acc,#e89b0c44 45%,transparent 70%)}
-.shila{width:30vmin;height:38vmin;border-radius:48% 52% 46% 54%/55% 55% 45% 45%;background:radial-gradient(circle at 35% 30%,#56585c,#0b0b0d 70%);box-shadow:0 0 30px #000}
+.glow{width:60vmin;height:60vmin;border-radius:50%;opacity:0;background:radial-gradient(circle,#ffd24a55,#e89b0c22 45%,transparent 70%)}
+.shila{width:min(96vw,135vh);aspect-ratio:2576/1337;background:url(images/shila.webp) center/contain no-repeat}
 .stage img{height:75vh;max-width:92vw;object-fit:contain;opacity:0}
 .stage p{align-self:end;margin:0 1rem 2rem;z-index:2}
 @media(prefers-reduced-motion:reduce){#story{height:100vh}}
