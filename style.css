@@ -47,3 +47,4 @@ nav{gap:.3rem .9rem;font-size:.95rem}
 .stage img{height:75vh;max-width:92vw;object-fit:contain;opacity:0}
 .stage p{align-self:end;margin:0 1rem 2rem;z-index:2}
 @media(prefers-reduced-motion:reduce){#story{height:100vh}}
+figure.wide{border-radius:3rem 3rem 8px 8px}figure.wide img{height:auto}
