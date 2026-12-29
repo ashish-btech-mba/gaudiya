@@ -17,23 +17,32 @@
 <p><label>Message<textarea name="message" rows="6" required maxlength="3000"></textarea></label></p>
 <input type="hidden" name="sent_at"><input type="hidden" name="time_zone"><input type="hidden" name="language"><input type="hidden" name="browser_and_system"><input type="hidden" name="screen">
 <div class="h-captcha" data-captcha="true"></div>
-<p id="captcha-note" role="alert"></p>
+<p id="captcha-note" role="status" aria-live="polite"></p>
 <p><button type="submit">Send message</button></p>
 <p><small><b>Privacy:</b> your name, email and message are sent to the site moderator, Ashish Kumar Singh, through Web3Forms. The time, time zone, language, browser, operating system and screen size are included to help with replies, spam checks and fixing problems. Details are used only for these purposes and deleted within 12 months. To see or delete yours, send a message using this form. Please do not include sensitive personal information.</small></p>
 </form></section><section><h2>About this website</h2><p>Created and moderated by Ashish Kumar Singh.<br>Contact on Instagram: <a href="https://www.instagram.com/ashish.london/">@ashish.london</a></p></section></main>
 <footer>|| Jai Gaur || Shri Radharamano Vijayate ||</footer><script src="fx.js?v=30"></script><script src="https://web3forms.com/client/script.js" async defer></script>
 <script>
-document.querySelector('form').addEventListener('submit',function(e){
-  var r=this.querySelector('[name="h-captcha-response"]');
-  if(!r||!r.value){e.preventDefault();document.getElementById('captcha-note').textContent='Please complete the captcha before sending.'}
-});
-</script><script>
-document.querySelector('form').addEventListener('submit',function(){
-  const f=this.elements;
+const form=document.querySelector('form'),note=document.getElementById('captcha-note'),btn=form.querySelector('button');
+form.addEventListener('submit',async function(e){
+  e.preventDefault();
+  const f=form.elements, token=form.querySelector('[name="h-captcha-response"]');
+  if(!token||!token.value){note.textContent='Please complete the captcha before sending.';return}
   f.sent_at.value=new Date().toString();
   f.time_zone.value=Intl.DateTimeFormat().resolvedOptions().timeZone||'';
   f.language.value=navigator.language||'';
   f.browser_and_system.value=navigator.userAgent;
   f.screen.value=screen.width+'x'+screen.height;
+  btn.disabled=true;note.textContent='Sending...';
+  try{
+    const res=await fetch(form.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(form)});
+    const data=await res.json();
+    if(!data.success)throw new Error(data.message);
+    form.reset();note.textContent='Thank you. Your message has been sent. Jai Gaur!';
+  }catch(err){
+    note.textContent='Sorry, your message could not be sent. Please try again later.';
+  }
+  btn.disabled=false;
+  if(window.hcaptcha)hcaptcha.reset();
 });
 </script></body></html>
