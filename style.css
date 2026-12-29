@@ -48,3 +48,5 @@ nav{gap:.3rem .9rem;font-size:.95rem}
 .stage p{align-self:end;margin:0 1rem 2rem;z-index:2}
 @media(prefers-reduced-motion:reduce){#story{height:100vh}}
 figure.wide{border-radius:3rem 3rem 8px 8px}figure.wide img{height:auto}
+ol.acharyas li{padding:.3rem .4rem;border-bottom:1px solid var(--gold)}ol.acharyas li:last-child{background:var(--card);font-weight:600}
+@media print{nav,.petal,footer{display:none}header{background:none;color:#000;border:0;padding:0}.arch{border:0;padding:0}body{background:#fff;color:#000;font-size:11pt}main section{animation:none;padding-top:0}ol.acharyas{columns:2}ol.acharyas li:last-child{background:none}}
