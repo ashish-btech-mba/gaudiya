@@ -1,7 +1,7 @@
 const $=id=>document.getElementById(id);
 const plain=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const slug=s=>plain(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const all=LIBRARY.filter(e=>e.type===document.body.dataset.type)
+const all=LIBRARY.filter(e=>e.type===document.body.dataset.type&&!e.text.startsWith('PASTE THE'))
   .sort((a,b)=>a.title.localeCompare(b.title,'en',{numeric:true}));
 const add=(parent,tag,text,cls)=>{const x=document.createElement(tag);x.textContent=text||'';if(cls)x.className=cls;parent.append(x);return x};
 [...new Set(all.map(e=>e.group))].sort().forEach(g=>add($('g'),'option',g).value=g);
