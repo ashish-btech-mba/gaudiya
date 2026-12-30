@@ -15,8 +15,15 @@ function show(){
     const first=e.title[0].toUpperCase();
     if(first!==letter){letter=first;add($('list'),'h2',letter).id='l-'+letter;const a=add($('az'),'a',letter+' ');a.href='#l-'+letter}
     const d=add($('list'),'details');d.id=slug(e.title);
-    add(d,'summary',e.title);add(d,'p',e.group);add(d,'p',e.text,'v');add(d,'p',e.meaning);if(e.link){const l=add(add(d,'p'),'a','Full song at kksongs.org');l.href=e.link}
+    add(d,'summary',e.title);add(d,'p',e.group);[['devanagari','Devanagari','hi'],['text','Roman','sa-Latn'],['hi','हिन्दी अर्थ','hi'],['meaning','English meaning','en'],['context','Bhava and context','en']].forEach(([k,label,lang])=>{const t=add(d,'details');t.open=k==='text'||k==='meaning';add(t,'summary',label);add(t,'p',e[k]||'TODO: verify','v').lang=lang});
+    const m=['raga','tala','prahar','scale'].map(k=>k+': '+(e[k]||'TODO: verify')).join(' · ');add(d,'p',m);
+    if(e.tags)add(d,'p','Occasions: '+e.tags.join(', '));
+    if(e.composer){add(add(d,'p'),'a','About the composer').href='sants.html#'+e.composer}
+    if(e.audio){const a=add(d,'audio');a.controls=true;a.src=e.audio}if(e.link){const l=add(add(d,'p'),'a','Full song at kksongs.org');l.href=e.link}
   });
 }
 function openLink(){const x=$(location.hash.slice(1));if(x&&x.tagName==='DETAILS'){x.open=true;x.scrollIntoView()}}
 $('q').oninput=show;$('g').onchange=show;window.onhashchange=openLink;show();openLink();
+
+const pb=document.createElement('button');pb.type='button';pb.textContent='Print / Save Booklet PDF';$('n').before(pb);
+pb.onclick=()=>{const all=[...document.querySelectorAll('#list details')],was=all.map(d=>d.open);all.forEach(d=>d.open=true);print();all.forEach((d,i)=>d.open=was[i])};

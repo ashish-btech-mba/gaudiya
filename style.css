@@ -51,3 +51,13 @@ figure.wide{border-radius:3rem 3rem 8px 8px}figure.wide img{height:auto}
 ol.acharyas li{padding:.3rem .4rem;border-bottom:1px solid var(--gold)}ol.acharyas li:last-child{background:var(--card);font-weight:600}
 @media print{nav,.petal,footer{display:none}header{background:none;color:#000;border:0;padding:0}.arch{border:0;padding:0}body{background:#fff;color:#000;font-size:11pt}main section{animation:none;padding-top:0}ol.acharyas{columns:2}ol.acharyas li:last-child{background:none}}
 textarea{font:inherit;width:100%;padding:.6rem;border:2px solid var(--gold);border-radius:6px;background:var(--card);color:var(--ink)}button{font:inherit;font-weight:600;padding:.6rem 1.6rem;border:0;border-radius:6px;background:var(--gold);color:#172b2c;cursor:pointer}
+
+#mt,nav label{position:absolute;opacity:0;width:1px;height:1px}
+@media(max-width:40rem){nav{position:static;flex-direction:column;align-items:center}#mt{position:static;opacity:0}nav label{position:static;opacity:1;width:auto;height:auto;color:#fff;cursor:pointer;padding:.4rem 1rem;border:1px solid var(--gold);border-radius:6px}#mt:focus-visible+label{outline:3px solid #fff}#mt:not(:checked)~a{display:none}}
+.tree ul{list-style:none;padding-left:1rem;border-left:2px solid var(--gold)}
+@media print{@page{size:A5;margin:12mm}input,select,button,#az,nav,header,footer,.petal{display:none!important}#list details{break-inside:avoid}body{background:#fff;color:#000}}
+
+.intro{text-align:center;font-size:1.2rem}section.card{margin-top:2rem;padding:1.5rem}
+form label{display:block;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem}.chips a{border:2px solid var(--gold);border-radius:2rem;padding:.3rem 1rem;color:var(--ink);text-decoration:none}.chips a:hover,.chips a:focus-visible{background:var(--gold);color:#172b2c}
+.me{text-align:center}.me .chips{justify-content:center}.mono{width:5rem;height:5rem;margin:auto;border-radius:50%;display:grid;place-items:center;background:var(--deep);color:#fff;border:3px solid var(--gold);font-weight:600;font-size:1.3rem}

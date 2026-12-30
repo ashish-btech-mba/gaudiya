@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gaudiya.in/</loc></url>
   <url><loc>https://gaudiya.in/about.html</loc></url>
   <url><loc>https://gaudiya.in/articles.html</loc></url>
   <url><loc>https://gaudiya.in/branches.html</loc></url>
@@ -10,14 +9,18 @@
   <url><loc>https://gaudiya.in/gallery.html</loc></url>
   <url><loc>https://gaudiya.in/gaudiya.html</loc></url>
   <url><loc>https://gaudiya.in/goswamis.html</loc></url>
+  <url><loc>https://gaudiya.in/</loc></url>
   <url><loc>https://gaudiya.in/kirtans.html</loc></url>
   <url><loc>https://gaudiya.in/learn.html</loc></url>
   <url><loc>https://gaudiya.in/library.html</loc></url>
   <url><loc>https://gaudiya.in/nimaipathshala.html</loc></url>
   <url><loc>https://gaudiya.in/parampara.html</loc></url>
   <url><loc>https://gaudiya.in/philosophy.html</loc></url>
+  <url><loc>https://gaudiya.in/privacy.html</loc></url>
   <url><loc>https://gaudiya.in/radharaman.html</loc></url>
   <url><loc>https://gaudiya.in/seva.html</loc></url>
   <url><loc>https://gaudiya.in/shlokas.html</loc></url>
   <url><loc>https://gaudiya.in/temple.html</loc></url>
+  <url><loc>https://gaudiya.in/sants.html</loc></url>
+  <url><loc>https://gaudiya.in/guides.html</loc></url>
 </urlset>

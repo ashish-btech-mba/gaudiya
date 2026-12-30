@@ -4,6 +4,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Shri Guru Vandana",
   "group": "Narottama Das Thakur",
+  "composer": "narottama-dasa-thakura",
   "text": "shri-guru-charana-padma, kevala-bhakati-sadma,\nbando mui savadhana mate\njahara prasade bhai, e bhava toriya jai,\nkrishna-prapti hoy jaha ha’te",
   "meaning": "I bow with care to the guru’s lotus feet, the home of pure devotion, by whose grace we cross worldly life and reach Krishna."
  },
@@ -11,6 +12,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Jaya Radha Madhava",
   "group": "Bhaktivinoda Thakur",
+  "composer": "bhaktivinoda-thakura",
   "text": "jaya radha-madhava kunja-bihari\ngopi-jana-vallabha giri-vara-dhari\nyashoda-nandana braja-jana-ranjana\nyamuna-tira-vana-chari",
   "meaning": "Glory to Radha’s Madhava, who plays in the groves, lifts Govardhan and delights the people of Braj."
  },
@@ -18,6 +20,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Radha Krishna Prana Mora",
   "group": "Narottama Das Thakur",
+  "composer": "narottama-dasa-thakura",
   "text": "radha-krishna prana mora yugala-kishora\njivane marane gati aro nahi mora",
   "meaning": "The youthful couple Radha and Krishna are my life. In life and death I have no other refuge."
  },
@@ -123,6 +126,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Gaura Arati",
   "group": "Bhaktivinoda Thakur",
+  "composer": "bhaktivinoda-thakura",
   "text": "jaya jaya gorachander arotiko shobha\njahnavi-tata-vane jaga-mana-lobha",
   "meaning": "Glory to the beautiful arati of Gaurachand in a grove beside the Ganga, which draws the heart of the world."
  },
@@ -130,6 +134,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Gauranga Bolite Habe",
   "group": "Narottama Das Thakur",
+  "composer": "narottama-dasa-thakura",
   "text": "gauranga bolite habe pulaka sharira\nhari hari bolite nayane ba’be nira",
   "meaning": "When will my body thrill on saying Gauranga, and tears flow as I say Hari?"
  },
@@ -137,6 +142,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Shri Krishna Chaitanya Prabhu Daya Kara More",
   "group": "Narottama Das Thakur",
+  "composer": "narottama-dasa-thakura",
   "text": "shri-krishna-chaitanya prabhu doya koro more\ntoma vina ke doyalu jagat-samsare",
   "meaning": "O Lord Chaitanya, be merciful to me. Who in all the world is as kind as you?"
  },
@@ -144,6 +150,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Hari Haraye Namah",
   "group": "Narottama Das Thakur",
+  "composer": "narottama-dasa-thakura",
   "text": "hari haraye namah krishna yadavaya namah\nyadavaya madhavaya keshavaya namah",
   "meaning": "Salutations to Hari, to Krishna of the Yadus, to Madhava and Keshava."
  },
@@ -196,6 +203,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Amar Jivan",
   "group": "Bhaktivinoda Thakur",
+  "composer": "bhaktivinoda-thakura",
   "text": "amara jivana sada pape rata\nnahiko punyera lesha\nparere udvega diyachi ye koto\ndiyachi jivere klesha",
   "meaning": "My life has been given to wrongdoing, with no trace of virtue. I have troubled others and caused living beings pain.",
   "link": "https://kksongs.org/songs/a/amarjivan.html"
@@ -204,6 +212,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Atma Nivedana Tuwa Pade Kori",
   "group": "Bhaktivinoda Thakur",
+  "composer": "bhaktivinoda-thakura",
   "text": "atma-nivedana tuwa pade kori\nhoinu parama sukhi\nduhkha dure gelo chinta na rohilo\nchaudike ananda dekhi",
   "meaning": "Having offered myself at your feet I am truly happy. Sorrow and worry have gone, and I see joy all around.",
   "link": "https://kksongs.org/songs/a/atmanivedanatuwapade.html"
@@ -212,6 +221,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Vibhavari Shesha",
   "group": "Bhaktivinoda Thakur",
+  "composer": "bhaktivinoda-thakura",
   "text": "vibhavari-shesha aloka-pravesha\nnidra chhadi utho jiva\nbolo hari hari mukunda murari\nrama krishna hayagriva",
   "meaning": "Night is over and light has come. Wake up and chant the names of Hari."
  },
@@ -219,6 +229,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Udilo Aruna",
   "group": "Bhaktivinoda Thakur",
+  "composer": "bhaktivinoda-thakura",
   "text": "udilo aruna puraba-bhage\ndvija-mani gora amani jage",
   "meaning": "As the dawn rises in the east, Gaura, jewel of the twice-born, awakes."
  },
@@ -226,6 +237,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Jiv Jago",
   "group": "Bhaktivinoda Thakur",
+  "composer": "bhaktivinoda-thakura",
   "text": "jiv jago jiv jago gaurachanda bole\nkota nidra yao maya-pishachira kole",
   "meaning": "Gaurachand calls: wake up, sleeping soul. How long will you sleep in the lap of illusion?"
  },
@@ -233,6 +245,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Nadiya Godrume",
   "group": "Bhaktivinoda Thakur",
+  "composer": "bhaktivinoda-thakura",
   "text": "nadiya-godrume nityananda mahajana\npatiyachhe nama-hatta jivera karana",
   "meaning": "In Godruma, Nityananda has opened a marketplace of the holy name for all souls."
  },
@@ -240,6 +253,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Gay Gora Madhur Svare",
   "group": "Bhaktivinoda Thakur",
+  "composer": "bhaktivinoda-thakura",
   "text": "gay gora madhur svare\nhare krishna hare krishna krishna krishna hare hare",
   "meaning": "Gaura sings the holy names in a sweet voice."
  },
@@ -247,6 +261,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Manasa Deha Geha",
   "group": "Bhaktivinoda Thakur",
+  "composer": "bhaktivinoda-thakura",
   "text": "manasa deha geha yo kichhu mora\narpilun tuwa pade nanda-kishora",
   "meaning": "Mind, body, home and all that is mine I offer at your feet, son of Nanda."
  },
@@ -254,6 +269,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Yashomati Nandana",
   "group": "Bhaktivinoda Thakur",
+  "composer": "bhaktivinoda-thakura",
   "text": "yashomati-nandana braja-baro-nagara\ngokula-ranjana kana",
   "meaning": "Krishna, son of Yashoda, hero of Braj and delight of Gokul."
  },
@@ -261,6 +277,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Gopinath",
   "group": "Bhaktivinoda Thakur",
+  "composer": "bhaktivinoda-thakura",
   "text": "gopinath mama nivedana suno\nvishayi durjana sada kama-rata\nkichhu nahi mora guna",
   "meaning": "O Gopinath, hear my prayer. I am worldly and full of desire, with no good quality."
  },
@@ -268,6 +285,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Ohe Vaishnava Thakur",
   "group": "Bhaktivinoda Thakur",
+  "composer": "bhaktivinoda-thakura",
   "text": "ohe vaishnava thakura doyara sagara\ne dase karuna kori",
   "meaning": "O Vaishnava, ocean of mercy, be kind to this servant."
  },
@@ -275,6 +293,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Sharira Avidya Jal",
   "group": "Bhaktivinoda Thakur",
+  "composer": "bhaktivinoda-thakura",
   "text": "sharira avidya-jal jodendriya tahe kal\njive phele vishaya-sagore",
   "meaning": "The body is a net of ignorance and the senses drag the soul into worldliness. Sung before honouring prasada."
  },
@@ -282,6 +301,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Nitai Pada Kamala",
   "group": "Narottama Das Thakur",
+  "composer": "narottama-dasa-thakura",
   "text": "nitai-pada-kamala koti-chandra-sushitala\nje chhayay jagata juday",
   "meaning": "Nitai’s lotus feet are cooling like countless moons, and their shade soothes the world."
  },
@@ -289,6 +309,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Hari Hari Biphale",
   "group": "Narottama Das Thakur",
+  "composer": "narottama-dasa-thakura",
   "text": "hari hari biphale janama gonainu\nmanushya-janama paiya radha-krishna na bhajiya",
   "meaning": "Alas, I have wasted this human birth without worshipping Radha and Krishna."
  },
@@ -296,6 +317,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Thakura Vaishnava Pada",
   "group": "Narottama Das Thakur",
+  "composer": "narottama-dasa-thakura",
   "text": "thakura vaishnava-pada avanira susampada\nshuna bhai hana eka mana",
   "meaning": "Listen with attention: the feet of the Vaishnavas are the great treasure of this earth."
  },
@@ -303,6 +325,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Je Anilo Prema Dhana",
   "group": "Narottama Das Thakur",
+  "composer": "narottama-dasa-thakura",
   "text": "je anilo prema-dhana karuna prachura\nheno prabhu kotha gela acharya-thakura",
   "meaning": "Where has he gone who so mercifully brought the treasure of divine love?"
  },
@@ -310,6 +333,7 @@ const LIBRARY = [
   "type": "kirtans",
   "title": "Ei Baro Karuna Koro",
   "group": "Narottama Das Thakur",
+  "composer": "narottama-dasa-thakura",
   "text": "ei-baro karuna koro vaishnava gosai\npatita-pavana toma bine keho nai",
   "meaning": "Be merciful this once. No one but you purifies the fallen."
  },
@@ -333,5 +357,9 @@ const LIBRARY = [
   "group": "Braj Bhajan",
   "text": `PASTE THE LYRICS HERE`,
   "meaning": "The singer’s heart has settled in Barsana, Shri Radha’s home. Worldly ties lose their hold, and the longing is to chant her name, have her darshan and keep the company of saints."
- }
+ },
+ {"type":"shlokas","title":"Upadeshamrita selections","group":"Rupa Goswami","text":"TODO: verify","meaning":"TODO: verify"},
+ {"type":"shlokas","title":"Madhurashtakam (full)","group":"Vallabhacharya","text":"TODO: verify","meaning":"TODO: verify"},
+ {"type":"shlokas","title":"Sri Radhikastakam","group":"TODO: verify","text":"TODO: verify","meaning":"TODO: verify"},
+ {"type":"shlokas","title":"Vilapa-kusumanjali selections","group":"Raghunatha Dasa Goswami","text":"TODO: verify","meaning":"TODO: verify"}
 ];
