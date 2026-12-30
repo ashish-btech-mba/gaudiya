@@ -61,3 +61,9 @@ textarea{font:inherit;width:100%;padding:.6rem;border:2px solid var(--gold);bord
 form label{display:block;font-weight:600}
 .chips{display:flex;flex-wrap:wrap;gap:.6rem}.chips a{border:2px solid var(--gold);border-radius:2rem;padding:.3rem 1rem;color:var(--ink);text-decoration:none}.chips a:hover,.chips a:focus-visible{background:var(--gold);color:#172b2c}
 .me{text-align:center}.me .chips{justify-content:center}.mono{width:5rem;height:5rem;margin:auto;border-radius:50%;display:grid;place-items:center;background:var(--deep);color:#fff;border:3px solid var(--gold);font-weight:600;font-size:1.3rem}
+
+.sants{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:.8rem;align-items:start}
+details.sant{background:var(--card);border:1px solid var(--gold);border-radius:10px;padding:.7rem}
+.sant summary{display:flex;gap:.8rem;align-items:center;list-style:none}.sant summary span{display:block}.sant small{display:block;font-weight:400}
+.sant summary img,.sant .mono{flex:none;width:3.6rem;height:3.6rem;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.sant summary .mono{display:grid;place-items:center;background:var(--deep);color:#fff;font-size:1.3rem}
