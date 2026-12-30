@@ -11,9 +11,17 @@ fetch('data/sants.json').then(r=>r.json()).then(all=>{
     if(s.image){const i=el(h,'img');i.src=s.image;i.alt=''}else el(h,'span',s.name.replace(/^(Dr\.|Siddha|A\. C\.|B\. R\.) /,'')[0],'mono');
     const n=el(h,'span');el(n,'strong',s.name);if(ok(s.dates))el(n,'small',s.dates);
     if(ok(s.bio))el(d,'p',s.bio);
+    if(!s.image&&s.wiki)picture(s,h,d);
     el(d,'p',s.lineageType+(s.places.length?' · '+s.places.join(', '):''));
     const u=el(d,'ul');for(const[k,t]of Object.entries(L))if(k!=='dates'&&ok(s[k]))el(u,'li',t+': '+s[k]);
     if(s.bhajans.length){const p=el(d,'p','Songs: ');s.bhajans.forEach(b=>{const a=el(p,'a',b.replace(/-/g,' ')+' ');a.href='kirtans.html#'+b})}
+  }
+  const seen={};
+  function picture(s,h,d){
+    seen[s.wiki]=seen[s.wiki]||fetch('https://en.wikipedia.org/api/rest_v1/page/summary/'+s.wiki).then(r=>r.ok?r.json():{}).catch(()=>({}));
+    seen[s.wiki].then(p=>{const u=p.thumbnail&&p.thumbnail.source;if(!u||!u.includes('/wikipedia/commons/'))return;
+      const i=new Image();i.alt='';i.onload=()=>{const m=h.querySelector('.mono');if(!m)return;m.replaceWith(i);
+        const a=el(el(d,'p'),'a','Picture: via Wikipedia (see image credit and licence)');a.href=p.content_urls.desktop.page};i.src=u});
   }
   function show(){
     const q=$('q').value.toLowerCase();$('list').textContent='';

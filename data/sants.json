@@ -42,7 +42,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "Mahaprabhu’s closest companion, who spread the holy name in Bengal.",
-  "verified": false
+  "verified": false,
+  "wiki": "Nityananda"
  },
  {
   "id": "advaita-acharya",
@@ -64,7 +65,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "Elder Vaishnava of Shantipur and close associate of Mahaprabhu.",
-  "verified": false
+  "verified": false,
+  "wiki": "Advaita_Acharya"
  },
  {
   "id": "gadadhara-pandita",
@@ -86,7 +88,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "Intimate associate of Mahaprabhu.",
-  "verified": false
+  "verified": false,
+  "wiki": "Gadadhara_Pandita"
  },
  {
   "id": "haridasa-thakura",
@@ -108,7 +111,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "Revered for constant chanting of the holy name.",
-  "verified": false
+  "verified": false,
+  "wiki": "Haridasa_Thakur"
  },
  {
   "id": "rupa-goswami",
@@ -130,7 +134,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "Author of Bhakti-rasamrita-sindhu.",
-  "verified": false
+  "verified": false,
+  "wiki": "Rupa_Goswami"
  },
  {
   "id": "sanatana-goswami",
@@ -152,7 +157,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "Author of Brihad-bhagavatamrita.",
-  "verified": false
+  "verified": false,
+  "wiki": "Sanatana_Goswami"
  },
  {
   "id": "raghunatha-bhatta-goswami",
@@ -174,7 +180,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "Known for Bhagavatam recitation.",
-  "verified": false
+  "verified": false,
+  "wiki": "Raghunatha_Bhatta_Goswami"
  },
  {
   "id": "jiva-goswami",
@@ -196,7 +203,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "Author of the Sat Sandarbhas.",
-  "verified": false
+  "verified": false,
+  "wiki": "Jiva_Goswami"
  },
  {
   "id": "gopal-bhatta-goswami",
@@ -240,7 +248,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "Author of Vilapa-kusumanjali.",
-  "verified": false
+  "verified": false,
+  "wiki": "Raghunatha_dasa_Goswami"
  },
  {
   "id": "prabodhananda-sarasvati",
@@ -284,7 +293,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "Author of Chaitanya Charitamrita.",
-  "verified": false
+  "verified": false,
+  "wiki": "Krishnadasa_Kaviraja"
  },
  {
   "id": "narottama-dasa-thakura",
@@ -309,7 +319,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "Poet of Prarthana and Prema-bhakti-chandrika.",
-  "verified": false
+  "verified": false,
+  "wiki": "Narottama_Dasa_Thakura"
  },
  {
   "id": "srinivasa-acharya",
@@ -421,7 +432,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "Author of the Govinda-bhashya.",
-  "verified": false
+  "verified": false,
+  "wiki": "Baladeva_Vidyabhushana"
  },
  {
   "id": "jagannatha-dasa-babaji",
@@ -470,7 +482,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "Writer and songwriter of the revival.",
-  "verified": false
+  "verified": false,
+  "wiki": "Bhaktivinoda_Thakur"
  },
  {
   "id": "gaurakishora-dasa-babaji",
@@ -492,7 +505,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "TODO: verify",
-  "verified": false
+  "verified": false,
+  "wiki": "Gaurakisora_Dasa_Babaji"
  },
  {
   "id": "radharaman-charan-das-dev",
@@ -665,7 +679,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "Scholar of a Radharaman Goswami family.",
-  "verified": false
+  "verified": false,
+  "wiki": "Shrivatsa_Goswami"
  },
  {
   "id": "dr-satyanarayana-dasa-babaji",
@@ -731,7 +746,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "Founder of the Gaudiya Math.",
-  "verified": false
+  "verified": false,
+  "wiki": "Bhaktisiddhanta_Sarasvati"
  },
  {
   "id": "a-c-bhaktivedanta-swami-prabhupada",
@@ -754,7 +770,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "Founder of ISKCON.",
-  "verified": false
+  "verified": false,
+  "wiki": "A._C._Bhaktivedanta_Swami_Prabhupada"
  },
  {
   "id": "b-r-sridhara-goswami",
@@ -921,7 +938,8 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "TODO: verify",
-  "verified": false
+  "verified": false,
+  "wiki": "Radhanath_Swami"
  },
  {
   "id": "dhanurdhara-swami",
@@ -941,6 +959,358 @@
   "disappearance": "TODO: verify",
   "image": "",
   "bio": "TODO: verify",
+  "verified": false
+ },
+ {
+  "id": "damodar-das-goswami",
+  "name": "Damodar Das Goswami",
+  "honorific": "TODO: verify",
+  "childhoodName": "TODO: verify",
+  "era": "Radharaman Goswami Acharyas",
+  "lineageType": "Non-institutional: Babaji / Hereditary Goswami",
+  "places": [
+   "Vrindavan"
+  ],
+  "dates": "TODO: verify",
+  "guru": "TODO: verify",
+  "parivara": "TODO: verify",
+  "samadhi": "TODO: verify",
+  "works": "TODO: verify",
+  "bhajans": [],
+  "appearance": "TODO: verify",
+  "disappearance": "TODO: verify",
+  "image": "images/p23.jpg",
+  "bio": "23th Acharya in the Shri Manmadhva Gaudeshwar parampara.",
+  "verified": false
+ },
+ {
+  "id": "mathuranath-goswami",
+  "name": "Mathuranath Goswami",
+  "honorific": "TODO: verify",
+  "childhoodName": "TODO: verify",
+  "era": "Radharaman Goswami Acharyas",
+  "lineageType": "Non-institutional: Babaji / Hereditary Goswami",
+  "places": [
+   "Vrindavan"
+  ],
+  "dates": "TODO: verify",
+  "guru": "TODO: verify",
+  "parivara": "TODO: verify",
+  "samadhi": "TODO: verify",
+  "works": "TODO: verify",
+  "bhajans": [],
+  "appearance": "TODO: verify",
+  "disappearance": "TODO: verify",
+  "image": "",
+  "bio": "24th Acharya in the Shri Manmadhva Gaudeshwar parampara.",
+  "verified": false
+ },
+ {
+  "id": "vishnu-das-goswami",
+  "name": "Vishnu Das Goswami",
+  "honorific": "TODO: verify",
+  "childhoodName": "TODO: verify",
+  "era": "Radharaman Goswami Acharyas",
+  "lineageType": "Non-institutional: Babaji / Hereditary Goswami",
+  "places": [
+   "Vrindavan"
+  ],
+  "dates": "TODO: verify",
+  "guru": "TODO: verify",
+  "parivara": "TODO: verify",
+  "samadhi": "TODO: verify",
+  "works": "TODO: verify",
+  "bhajans": [],
+  "appearance": "TODO: verify",
+  "disappearance": "TODO: verify",
+  "image": "",
+  "bio": "25th Acharya in the Shri Manmadhva Gaudeshwar parampara.",
+  "verified": false
+ },
+ {
+  "id": "meghashyam-goswami",
+  "name": "Meghashyam Goswami",
+  "honorific": "TODO: verify",
+  "childhoodName": "TODO: verify",
+  "era": "Radharaman Goswami Acharyas",
+  "lineageType": "Non-institutional: Babaji / Hereditary Goswami",
+  "places": [
+   "Vrindavan"
+  ],
+  "dates": "TODO: verify",
+  "guru": "TODO: verify",
+  "parivara": "TODO: verify",
+  "samadhi": "TODO: verify",
+  "works": "TODO: verify",
+  "bhajans": [],
+  "appearance": "TODO: verify",
+  "disappearance": "TODO: verify",
+  "image": "",
+  "bio": "26th Acharya in the Shri Manmadhva Gaudeshwar parampara.",
+  "verified": false
+ },
+ {
+  "id": "raghunath-das-goswami",
+  "name": "Raghunath Das Goswami",
+  "honorific": "TODO: verify",
+  "childhoodName": "TODO: verify",
+  "era": "Radharaman Goswami Acharyas",
+  "lineageType": "Non-institutional: Babaji / Hereditary Goswami",
+  "places": [
+   "Vrindavan"
+  ],
+  "dates": "TODO: verify",
+  "guru": "TODO: verify",
+  "parivara": "TODO: verify",
+  "samadhi": "TODO: verify",
+  "works": "TODO: verify",
+  "bhajans": [],
+  "appearance": "TODO: verify",
+  "disappearance": "TODO: verify",
+  "image": "",
+  "bio": "27th Acharya in the Shri Manmadhva Gaudeshwar parampara.",
+  "verified": false
+ },
+ {
+  "id": "devaki-nandan-goswami",
+  "name": "Devaki Nandan Goswami",
+  "honorific": "TODO: verify",
+  "childhoodName": "TODO: verify",
+  "era": "Radharaman Goswami Acharyas",
+  "lineageType": "Non-institutional: Babaji / Hereditary Goswami",
+  "places": [
+   "Vrindavan"
+  ],
+  "dates": "TODO: verify",
+  "guru": "TODO: verify",
+  "parivara": "TODO: verify",
+  "samadhi": "TODO: verify",
+  "works": "TODO: verify",
+  "bhajans": [],
+  "appearance": "TODO: verify",
+  "disappearance": "TODO: verify",
+  "image": "",
+  "bio": "28th Acharya in the Shri Manmadhva Gaudeshwar parampara.",
+  "verified": false
+ },
+ {
+  "id": "radha-lal-goswami",
+  "name": "Radha Lal Goswami",
+  "honorific": "TODO: verify",
+  "childhoodName": "TODO: verify",
+  "era": "Radharaman Goswami Acharyas",
+  "lineageType": "Non-institutional: Babaji / Hereditary Goswami",
+  "places": [
+   "Vrindavan"
+  ],
+  "dates": "TODO: verify",
+  "guru": "TODO: verify",
+  "parivara": "TODO: verify",
+  "samadhi": "TODO: verify",
+  "works": "TODO: verify",
+  "bhajans": [],
+  "appearance": "TODO: verify",
+  "disappearance": "TODO: verify",
+  "image": "",
+  "bio": "29th Acharya in the Shri Manmadhva Gaudeshwar parampara.",
+  "verified": false
+ },
+ {
+  "id": "giridhari-goswami",
+  "name": "Giridhari Goswami",
+  "honorific": "TODO: verify",
+  "childhoodName": "TODO: verify",
+  "era": "Radharaman Goswami Acharyas",
+  "lineageType": "Non-institutional: Babaji / Hereditary Goswami",
+  "places": [
+   "Vrindavan"
+  ],
+  "dates": "TODO: verify",
+  "guru": "TODO: verify",
+  "parivara": "TODO: verify",
+  "samadhi": "TODO: verify",
+  "works": "TODO: verify",
+  "bhajans": [],
+  "appearance": "TODO: verify",
+  "disappearance": "TODO: verify",
+  "image": "",
+  "bio": "30th Acharya in the Shri Manmadhva Gaudeshwar parampara.",
+  "verified": false
+ },
+ {
+  "id": "gulab-lal-goswami",
+  "name": "Gulab Lal Goswami",
+  "honorific": "TODO: verify",
+  "childhoodName": "TODO: verify",
+  "era": "Radharaman Goswami Acharyas",
+  "lineageType": "Non-institutional: Babaji / Hereditary Goswami",
+  "places": [
+   "Vrindavan"
+  ],
+  "dates": "TODO: verify",
+  "guru": "TODO: verify",
+  "parivara": "TODO: verify",
+  "samadhi": "TODO: verify",
+  "works": "TODO: verify",
+  "bhajans": [],
+  "appearance": "TODO: verify",
+  "disappearance": "TODO: verify",
+  "image": "",
+  "bio": "31th Acharya in the Shri Manmadhva Gaudeshwar parampara.",
+  "verified": false
+ },
+ {
+  "id": "murlidhar-goswami",
+  "name": "Murlidhar Goswami",
+  "honorific": "TODO: verify",
+  "childhoodName": "TODO: verify",
+  "era": "Radharaman Goswami Acharyas",
+  "lineageType": "Non-institutional: Babaji / Hereditary Goswami",
+  "places": [
+   "Vrindavan"
+  ],
+  "dates": "TODO: verify",
+  "guru": "TODO: verify",
+  "parivara": "TODO: verify",
+  "samadhi": "TODO: verify",
+  "works": "TODO: verify",
+  "bhajans": [],
+  "appearance": "TODO: verify",
+  "disappearance": "TODO: verify",
+  "image": "",
+  "bio": "32th Acharya in the Shri Manmadhva Gaudeshwar parampara.",
+  "verified": false
+ },
+ {
+  "id": "preetam-lal-goswami",
+  "name": "Preetam Lal Goswami",
+  "honorific": "TODO: verify",
+  "childhoodName": "TODO: verify",
+  "era": "Radharaman Goswami Acharyas",
+  "lineageType": "Non-institutional: Babaji / Hereditary Goswami",
+  "places": [
+   "Vrindavan"
+  ],
+  "dates": "TODO: verify",
+  "guru": "TODO: verify",
+  "parivara": "TODO: verify",
+  "samadhi": "TODO: verify",
+  "works": "TODO: verify",
+  "bhajans": [],
+  "appearance": "TODO: verify",
+  "disappearance": "TODO: verify",
+  "image": "",
+  "bio": "33th Acharya in the Shri Manmadhva Gaudeshwar parampara.",
+  "verified": false
+ },
+ {
+  "id": "manilal-goswami",
+  "name": "Manilal Goswami",
+  "honorific": "TODO: verify",
+  "childhoodName": "TODO: verify",
+  "era": "Radharaman Goswami Acharyas",
+  "lineageType": "Non-institutional: Babaji / Hereditary Goswami",
+  "places": [
+   "Vrindavan"
+  ],
+  "dates": "TODO: verify",
+  "guru": "TODO: verify",
+  "parivara": "TODO: verify",
+  "samadhi": "TODO: verify",
+  "works": "TODO: verify",
+  "bhajans": [],
+  "appearance": "TODO: verify",
+  "disappearance": "TODO: verify",
+  "image": "",
+  "bio": "34th Acharya in the Shri Manmadhva Gaudeshwar parampara.",
+  "verified": false
+ },
+ {
+  "id": "vijay-krishna-goswami",
+  "name": "Vijay Krishna Goswami",
+  "honorific": "TODO: verify",
+  "childhoodName": "TODO: verify",
+  "era": "Radharaman Goswami Acharyas",
+  "lineageType": "Non-institutional: Babaji / Hereditary Goswami",
+  "places": [
+   "Vrindavan"
+  ],
+  "dates": "TODO: verify",
+  "guru": "TODO: verify",
+  "parivara": "TODO: verify",
+  "samadhi": "TODO: verify",
+  "works": "TODO: verify",
+  "bhajans": [],
+  "appearance": "TODO: verify",
+  "disappearance": "TODO: verify",
+  "image": "images/p35.jpg",
+  "bio": "35th Acharya in the Shri Manmadhva Gaudeshwar parampara.",
+  "verified": false
+ },
+ {
+  "id": "atul-krishna-goswami",
+  "name": "Atul Krishna Goswami",
+  "honorific": "TODO: verify",
+  "childhoodName": "TODO: verify",
+  "era": "Radharaman Goswami Acharyas",
+  "lineageType": "Non-institutional: Babaji / Hereditary Goswami",
+  "places": [
+   "Vrindavan"
+  ],
+  "dates": "TODO: verify",
+  "guru": "TODO: verify",
+  "parivara": "TODO: verify",
+  "samadhi": "TODO: verify",
+  "works": "TODO: verify",
+  "bhajans": [],
+  "appearance": "TODO: verify",
+  "disappearance": "TODO: verify",
+  "image": "images/p36.jpg",
+  "bio": "36th Acharya in the Shri Manmadhva Gaudeshwar parampara.",
+  "verified": false
+ },
+ {
+  "id": "shribhuti-krishna-goswami",
+  "name": "Shribhuti Krishna Goswami",
+  "honorific": "TODO: verify",
+  "childhoodName": "TODO: verify",
+  "era": "Radharaman Goswami Acharyas",
+  "lineageType": "Non-institutional: Babaji / Hereditary Goswami",
+  "places": [
+   "Vrindavan"
+  ],
+  "dates": "TODO: verify",
+  "guru": "TODO: verify",
+  "parivara": "TODO: verify",
+  "samadhi": "TODO: verify",
+  "works": "TODO: verify",
+  "bhajans": [],
+  "appearance": "TODO: verify",
+  "disappearance": "TODO: verify",
+  "image": "images/p37.jpg",
+  "bio": "37th Acharya in the Shri Manmadhva Gaudeshwar parampara.",
+  "verified": false
+ },
+ {
+  "id": "sarvabhauma-madhusudan-goswami",
+  "name": "Sarvabhauma Madhusudan Goswami",
+  "honorific": "TODO: verify",
+  "childhoodName": "TODO: verify",
+  "era": "Radharaman Goswami Acharyas",
+  "lineageType": "Non-institutional: Babaji / Hereditary Goswami",
+  "places": [
+   "Vrindavan"
+  ],
+  "dates": "TODO: verify",
+  "guru": "TODO: verify",
+  "parivara": "TODO: verify",
+  "samadhi": "TODO: verify",
+  "works": "TODO: verify",
+  "bhajans": [],
+  "appearance": "TODO: verify",
+  "disappearance": "TODO: verify",
+  "image": "",
+  "bio": "Radharaman sevayat in the line of Gopal Bhatta Goswami; a Sanskrit scholar and preacher of Mahaprabhu’s teachings.",
   "verified": false
  }
 ]
